@@ -1,0 +1,523 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+.topbar {
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 30px;
+  font-size: 14px;
+  gap: 50px;
+}
+.left span{
+  color:gray;
+}
+.left t{
+  color: rgb(194, 112, 112);
+}
+.top, .topp{
+  background-color: #000;
+  color: gray;
+  border: solid 0px black;
+}
+.top:hover{
+  color: gray;
+}
+.topbar a {
+  color: gray;
+  text-decoration: none;
+  margin-left: 10px;
+}
+.mainheader {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 10px 30px;
+}
+.headertop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+.menuicon {
+  font-size: 20px;
+  display: block;
+}
+.logo img {
+  width: 400px;
+  max-width: 160px;
+}
+.leftgroup {
+  display: flex;
+  align-items: center;   
+  gap: 15px; 
+}
+.searchbar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 0px solid #ccc;
+  border-radius: 20px;
+  padding: 6px 12px;
+  max-width: 300px;
+  color: gray;
+  width: 100%;
+}
+.searchbar input {
+  border: none;
+  outline: none;
+  margin-left: 10px;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 22px;
+}
+.icons span {
+  font-size: 16px;
+}
+.bottomnav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 12px 0;
+}
+.bottomnav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  font-size: 14px;
+}
+.bottomnav a:hover{
+  color: rgb(194, 112, 112);
+}
+.bottomnav a.active {
+  color: rgb(194, 112, 112);
+}
+.bottomnav li {
+  list-style: none;
+  position: relative;
+}
+.offerbadge {
+  background: red;
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-left: 5px;
+}
+.megamenu {
+ position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  padding: 20px 50px;
+  display: none;
+  justify-content: space-between;
+  z-index: 500;
+  width: 700px;
+  border: solid 1px black;
+  border-radius: 4px;
+}
+.bottomnav li:hover .megamenu {
+  display: flex;
+}
+.megamenu .column {
+  flex: 1;
+  padding: 0 20px;
+  width: auto;
+}
+.megamenu h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.megamenu a {
+  display: block;
+  padding: 5px 0;
+  color: #444;
+  text-decoration: none;
+  font-size: 13px;
+}
+.megamenu a:hover {
+  color: rgb(187, 93, 93);
+}
+.drop {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 180px;
+  display: none;
+  flex-direction: column;
+  border: solid 1px black;
+  border-radius: 4px;
+}
+.bottomnav li:hover .drop {
+  display: flex;
+}
+.drop a {
+  padding: 10px 15px;
+  font-size: 14px;
+  color: #444;
+}
+.drop a:hover {
+  background: #eee;
+}
+.pic img{
+  width: 1510px;
+  height: 530px;
+  border-radius: 4px;
+  align-items: center;
+}
+.dealheader {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 15px;
+  margin-top: 20px;
+}
+.dealheader span {
+  margin-left: 15px;
+  font-weight: normal;
+  color: gray;
+  font-size: 18px;
+}
+.dealheader button {
+  background: black;
+  border: none;
+  margin-left: 15px;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 150px;
+  height: 50px;
+  margin-top: 10px;
+  color: white;
+  }
+.dealcontainer {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+.dealcard img {
+  width: 550px;
+  /* max-width: 100%; */
+  border-radius: 8px;
+  height: 250px;
+}
+.categorysection {
+  text-align: center;
+  padding: 40px 50px;
+}
+.categorysection h2 {
+  font-size: 30px;
+  margin-bottom: 90px;
+}
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 90px;
+  font-weight: bold;
+}
+.category img{
+  width: 110px;
+  height: 120px;
+  
+}
+.category p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+.blogsection {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: rgba(224, 221, 221, 0.826);
+}
+.blogsection h2{
+    font-size:30px;
+    margin-bottom: 30px;
+}
+.blogcontainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  height: 380px;
+}
+.blogcard {
+  background-color: rgba(224, 221, 221, 0.826);
+  border-radius: 8px;
+  overflow: hidden;
+  width: 380px;
+  text-align: left;
+  margin-top: 30px;
+  height: 330px;
+}
+.blogimage {
+  position: relative;
+}
+.blogimage img {
+  width: 100%;
+  border-radius: 4px;
+  height: 200px;
+}
+.blogimagee{
+  position: relative;
+}
+.blogimagee img{
+  width: 100%;
+  border-radius: 4px;
+  height: 200px;
+}
+.blogdate {
+  position: absolute;
+  top: 10px;
+  left: -33px;
+  background: rgb(194, 112, 112);
+  color: white;
+  font-size: 15px;
+  padding: 5px 10px;
+  border-radius: 15px;
+  width: 130px;
+  text-align: right;
+}
+.bloginfo {
+  padding: 15px;
+}
+.blogmeta {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 10px;
+}
+.metaitem {
+  padding: 0 10px;
+  border-right: 1px solid #989696;
+}
+.metaitem:last-child {
+  border-right: none;
+}
+.blogtitle {
+  font-size: 16px;
+  font-weight: bold;
+}
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr; 
+  /* align-items: stretch; */
+  padding: 50px 80px 20px; 
+  background: #fff; 
+  gap: 40px;
+  position: relative;
+  height: 300px;
+  }
+.contactinfo .infoblock { 
+  margin-bottom: 16px; 
+}
+.contactinfo span {
+  display: block;
+  color: gray;
+  font-size: 17px;
+  margin-bottom: 4px;
+ }
+.contactinfo p {
+  display: flex; 
+  align-items: center;
+  gap: 6px; 
+}
+.contactinfo i { 
+  color: rgb(194, 112, 112);
+  font-size: 17px;
+   }
+.contactinfo a { 
+  text-decoration: none;
+  color: #000; 
+  font-size: 18px;
+  font-weight: 600;
+}
+.footercenter {
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: flex-start; 
+}
+.footercenter img {
+  width: 150px; 
+ } 
+ .footercenter p { 
+  font-size: 16px;
+  max-width: 450px; 
+  text-align: center;
+} 
+.footerlinks { 
+  display: flex;
+  gap: 40px; 
+  text-align: left; 
+  font-size: 16px;
+} 
+.footerlinks ul {
+  list-style: none;
+ } 
+ .footerlinks li {
+   margin-bottom: 14px;
+  } 
+.footerlinks a { 
+  text-decoration: none; 
+  color: #333; 
+  font-size: 16px;
+ }
+.footerlinks a:hover {
+  color: #c47a2c; 
+}
+.footerline {
+  border: none;
+  height: 1px;
+  background-color: #000000;
+  margin: 0 80px;
+ }
+.contactinfo,
+.footercenter,
+.footerlinks {
+  position: relative;
+  padding-right: 20px; 
+}
+.contactinfo::after,
+.footercenter::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 180px;
+  background-color: #ccc; 
+}
+.copyright {
+  text-align: center;
+  font-size: 16px;
+  padding: 15px;
+  color: black;
+}
+
+@media screen and (max-width: 480px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    gap: 5px;
+    font-size: 12px;
+  }
+.left, .right {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+.headertop {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+.logo img {
+    width: 90px;
+    margin: 0 auto;
+  }
+.searchbar {
+    width: 100%;
+  }
+ .icons {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 16px;
+    flex-wrap: wrap;
+    
+  }
+.bottomnav {
+    display: flex !important;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+.bottomnav a {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+  }
+.megamenu, .drop {
+    display: none; 
+    width: 100%;
+    flex-direction: column;
+    padding: 10px 0;
+    border: none;
+  }
+ .menuicon {
+    display: block;
+    font-size: 22px;
+  }
+.pic img{
+  width: 350px;
+  height: 150px;
+  margin-left: 11px;
+}
+.dealheader {
+    font-size: 17px;
+    text-align: center;
+  }
+.dealheader button {
+    width: 100%;
+    max-width: 180px;
+    margin: 10px auto 0;
+  }
+.dealcard img{
+    width: 340px;
+  }
+.dealcontainer {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+.category img {
+    width: 80px;
+    height: 80px;
+  }
+ .categories {
+    justify-content: center;
+    gap: 20px;
+  }
+.blogcontainer {
+    flex-direction: column;
+    gap: 20px;
+    height: auto;
+  }
+.blogcard {
+    width: 100%;
+    height: auto;
+  }
+  .blogimage, .blogimagee{
+    width: 350px;
+  }
+.footer {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+    height: auto;
+  }
+.footerline {
+    margin: 0 20px;
+  }
+.copyright {
+    text-align: center;
+    font-size: 14px;
+  }
+}
